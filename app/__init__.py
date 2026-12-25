@@ -14,16 +14,17 @@ import json
 from . import state_abbr
 
 # global constants
+COVID_ACT_NOW_KEY = os.environ.get('COVID_ACT_NOW_API_KEY', 'YOUR_API_KEY_HERE')
 URL_INFECT = 'https://opendata.maryland.gov/api/views/tm86-dujs/rows.csv?accessType=DOWNLOAD'
 URL_VACCINE = 'https://opendata.maryland.gov/api/views/4ibg-xizv/rows.csv?accessType=DOWNLOAD'
 URL_TOTAL_POP = 'https://opendata.maryland.gov/api/views/r7ky-rq9s/rows.csv?accessType=DOWNLOAD'
 CSV_INFECT = 'MD_COVID-19_-_Cases_by_County.csv'
 CSV_VACCINE = 'MD_COVID-19_-_Vaccinations_by_County.csv'
 
-URL_CURR_STATES = 'https://api.covidactnow.org/v2/states.csv?apiKey=fc20e15ab3024b65939c396e1c2f0761'
-URL_CURR_COUNTIES = 'https://api.covidactnow.org/v2/counties.csv?apiKey=fc20e15ab3024b65939c396e1c2f0761'
-URL_DATE_STATES = 'https://api.covidactnow.org/v2/states.timeseries.csv?apiKey=fc20e15ab3024b65939c396e1c2f0761'
-URL_DATE_COUNTIES = 'https://api.covidactnow.org/v2/counties.timeseries.csv?apiKey=fc20e15ab3024b65939c396e1c2f0761'
+URL_CURR_STATES = 'https://api.covidactnow.org/v2/states.csv?apiKey=' + COVID_ACT_NOW_KEY
+URL_CURR_COUNTIES = 'https://api.covidactnow.org/v2/counties.csv?apiKey=' + COVID_ACT_NOW_KEY
+URL_DATE_STATES = 'https://api.covidactnow.org/v2/states.timeseries.csv?apiKey=' + COVID_ACT_NOW_KEY
+URL_DATE_COUNTIES = 'https://api.covidactnow.org/v2/counties.timeseries.csv?apiKey=' + COVID_ACT_NOW_KEY
 CSV_DATE_COUNTIES = 'counties.timeseries.csv'
 
 
