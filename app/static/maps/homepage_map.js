@@ -1,5 +1,5 @@
 
-var mapboxAccessToken = 'pk.eyJ1IjoiZG1haG1vdDEiLCJhIjoiY2wyZG9iZWZ0MTBndzNqbzJzdXNzb2h6bSJ9.2BX2tXgNFgi3dpWmam5zTA';
+var mapboxAccessToken = 'YOUR_MAPBOX_TOKEN_HERE';
 
 // base map layer
 var baseLayer = L.tileLayer('https://api.mapbox.com/styles/v1/{id}/tiles/{z}/{x}/{y}?access_token=' + mapboxAccessToken, {
